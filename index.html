@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mon CV Personnel</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- React -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  
+
+</head>
+
+<body>
+
+    <div id="particles-js"></div>
+
+    <!-- NAVBAR -->
+<nav class="navbar">
+
+  <div class="container nav-content">
+
+    <h2 class="logo">MonCV</h2>
+
+    <ul class="nav-links">
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#skills">Compétences</a></li>
+      <li><a href="#formation">Formation</a></li>
+      <li><a href="#projects">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+  </div>
+
+<button id="darkModeBtn">🌙</button>
+</nav> 
+
+
+  <!-- HEADER -->
+  <header>
+    <div class="container header-content">
+      <img src="images/setup.jpg" alt="profile" class="profile-img">
+
+      <div>
+        <h1>NAOUAL BIRZA</h1>
+        <h3 id="typing"></h3>
+
+        <p>
+          <i class="fa-solid fa-envelope"></i>
+          NaoualBirza@gmail.com
+        </p>
+
+        <p>
+          <i class="fa-brands fa-linkedin"></i>
+          linkedin.com/in/votreprofil
+        </p>
+
+        <p>
+          <i class="fa-brands fa-github"></i>
+          github.com/votreusername
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="about container">
+    <h2>À propos</h2>
+
+    <p>
+      Je suis une étudiante passionnée par le développement web et les nouvelles technologies. Curieuse et motivée, j’aime concevoir des interfaces modernes, interactives et responsives. Au cours de ma formation, j’ai développé des compétences en HTML, CSS, JavaScript, ReactJS et jQuery, ainsi qu’en création de projets web dynamiques. Sérieuse et créative, je cherche constamment à améliorer mes connaissances afin de devenir une développeuse compétente capable de réaliser des applications innovantes et professionnelles.
+
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills"  class="skills container">
+    <h2>Compétences</h2>
+
+    <div class="skill">
+      <p>HTML</p>
+      <div class="progress">
+        <div class="progress-bar" data-width="95%"></div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <p>CSS</p>
+      <div class="progress">
+        <div class="progress-bar" data-width="85%"></div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <p>JavaScript</p>
+      <div class="progress">
+        <div class="progress-bar" data-width="80%"></div>
+      </div>
+    </div>
+
+    <div class="skill">
+      <p>ReactJS</p>
+      <div class="progress">
+        <div class="progress-bar" data-width="75%"></div>
+      </div>
+    </div>
+
+    <div class="skill">
+        <p>c</p>
+        <div class="progress">
+         <div class="progress-bar" data-width="80%"></div>
+    </div>
+    </div>
+
+<div class="skill">
+        <p>c++</p>
+       <div class="progress">
+         <div class="progress-bar" data-width="64%"></div>
+    </div>
+    </div>
+
+<div class="skill">
+    
+        <p>SQL</p>
+        <div class="progress">
+         <div class="progress-bar" data-width="54%"></div>
+    </div>
+    </div>
+
+  </section>
+
+  <!-- FORMATION -->
+  <!--<section class="education container">
+    <h2>Formation</h2>
+
+    <div class="accordion">
+      <div class="accordion-header">
+        MIP-Informatique - 2025-2026
+      </div>
+
+      <div class="accordion-body">
+        Université Cadi Ayad des Sciences Semlaliya — Développement Web et Programmation.
+      </div>
+    </div>
+
+    <div class="accordion">
+      <div class="accordion-header">
+        Baccalauréat - 2024
+      </div>
+
+      <div class="accordion-body">
+        Lycée ABC — Filière Sciences Mathématiques.
+      </div>
+    </div>
+  </section>
+<!-- FORMATION -->
+<section id="formation" class="formation">
+
+    <h2 class="section-title">Formation</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item left">
+
+            <div class="timeline-content">
+
+                <h3>Licence MIP-INF</h3>
+
+                <span>2024 - 2026</span>
+
+                <p>
+                    Faculté des Sciences Semlalia Marrakech.
+                    Formation en développement web,
+                    bases de données,analyse numérique,structure de données, algorithmique
+                    et programmation orientée objet.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+
+
+        <div class="timeline-item right">
+
+            <div class="timeline-content">
+
+                <h3>Baccalauréat Sciences Mathématiques</h3>
+
+                <span>2023 - 2024</span>
+
+                <p>
+                    Études scientifiques avec spécialisation
+                    en mathématiques et physique.
+                    Développement des compétences analytiques
+                    et logiques.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+
+
+        <div class="timeline-item left">
+
+            <div class="timeline-content">
+
+                <h3>Formation en Développement Web</h3>
+
+                <span>2025</span>
+
+                <p>
+                    Apprentissage de HTML, CSS,
+                    JavaScript,Dom, ReactJS et GitHub.
+                    Réalisation de projets interactifs
+                    et responsives.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+  <!-- PROJECTS -->
+  <section id="projects"  class="projects container">
+    <h2>Expériences & Projets</h2>
+
+    <div id="projects-root"></div>
+  </section>
+
+  <!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+    <h2 class="section-title">
+        Contact
+    </h2>
+
+
+    <form id="contactForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Votre nom"
+        >
+
+
+
+
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Votre email"
+        >
+
+
+
+
+
+        <textarea
+            id="message"
+            placeholder="Votre message"
+        ></textarea>
+
+
+
+
+
+        <button type="submit">
+            Envoyer
+        </button>
+
+    </form>
+
+</section>
+
+<footer class="footer">
+
+    <p>
+        © 2026 Naoual Birza | CV Interactif
+    </p>
+
+    <div class="footer-socials">
+
+        <a href="#">
+            <i class="fab fa-github"></i>
+        </a>
+
+        <a href="#">
+            <i class="fab fa-linkedin"></i>
+        </a>
+
+        <a href="#">
+            <i class="fas fa-envelope"></i>
+        </a>
+
+    </div>
+</footer>
+<script src="script.js"></script>
+<script type="text/babel" src="app.js"></script>
+
+</body>
+</html>
